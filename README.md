@@ -44,8 +44,8 @@ Find code examples for other programming languages [**here**](https://github.com
   "results": [
     {
       "content": "<!DOCTYPE html><html lang=\"en\"><head><title data-react-helmet=\"true\">T-Shirts for Sale | Redbubble</ ... </html>",
-      "created_at": "2024-02-20 12:32:00",
-      "updated_at": "2024-02-20 12:32:06",
+      "created_at": "2025-02-20 12:32:00",
+      "updated_at": "2025-02-20 12:32:06",
       "page": 1,
       "url": "https://www.redbubble.com/g/t-shirts",
       "job_id": "7165684517376645121",
